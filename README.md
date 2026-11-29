@@ -103,14 +103,14 @@ Check your ALSA playback device number:
 aplay -l
 ```
 
-By default, the script outputs to `plughw:0,0` (the 3.5 mm headphone jack on Raspberry Pi 1). If your audio output has a different card/device index (common on Raspberry Pi 4/5 or USB sound cards), update the `aplay` command in `main.py`.
+By default, the script outputs to `plughw:0,0` (the 3.5 mm headphone jack on Raspberry Pi 1). If your audio output has a different card/device index (common on Raspberry Pi 4/5 or USB sound cards), update the `aplay` command in `OpenColorophone.py`.
 
 ### 4. Run Manually
 ```bash
-python3 main.py
+python3 OpenColorophone.py
 ```
 
-*(Optional)* To run with a visual debug window on a desktop environment, set `F_ENABLE_DEB_VIS = 1` in `main.py` and install `pygame` (`sudo apt install -y python3-pygame`).
+*(Optional)* To run with a visual debug window on a desktop environment, set `F_ENABLE_DEB_VIS = 1` in `OpenColorophone.py` and install `pygame` (`sudo apt install -y python3-pygame`).
 
 ---
 
@@ -131,7 +131,7 @@ Type=simple
 User=pi
 SupplementaryGroups=audio video
 WorkingDirectory=/home/pi/OpenColorophone
-ExecStart=/home/pi/OpenColorophone/OpenColorophone/bin/python3 /home/pi/OpenColorophone/main.py
+ExecStart=/home/pi/OpenColorophone/OpenColorophone/bin/python3 /home/pi/OpenColorophone/OpenColorophone.py
 Restart=always
 RestartSec=3
 
