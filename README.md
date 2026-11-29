@@ -90,7 +90,7 @@ sudo apt install -y python3-opencv python3-numpy alsa-utils
 Create a virtual environment with `--system-site-packages` so it can access the system-installed `cv2` and `numpy`:
 
 ```bash
-git clone https://github.com
+git clone https://github.com/CodeDesign2763/OpenColorophone
 cd OpenColorophone
 python3 -m venv --system-site-packages OpenColorophone
 source OpenColorophone/bin/activate
